@@ -1,0 +1,7 @@
+# Development dependencies for Exercise Tracking ML Model
+black==22.3.0
+flake8==4.0.1
+pytest==6.2.4
+pytest-cov==3.0.0
+jupyter==1.0.0
+notebook==6.4.10
